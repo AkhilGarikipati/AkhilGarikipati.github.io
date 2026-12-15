@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madison · a brand-voice checker · Akhil Garikipati</title>
+<meta name="description" content="Madison scores a reply against Flexjet's own voice, shows the exact phrases to fix and drafts a rewrite that code checks for invented facts. A person still signs off.">
+<meta name="author" content="Akhil Garikipati">
+<meta name="theme-color" content="#0E0F11">
+<link rel="canonical" href="https://akhilgarikipati.github.io/work/madison.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Madison · a brand-voice checker · Akhil Garikipati">
+<meta property="og:description" content="Madison scores a reply against Flexjet's own voice, shows the exact phrases to fix and drafts a rewrite that code checks for invented facts. A person still signs off.">
+<meta property="og:url" content="https://akhilgarikipati.github.io/work/madison.html">
+<meta property="og:image" content="https://akhilgarikipati.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/BigShouldersDisplay-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/AtkinsonHyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>document.documentElement.classList.remove('no-js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="compact" href="../index.html" aria-label="Akhil Garikipati, home"><svg class="tk" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="1" y="1" width="98" height="98" rx="20" fill="#0E0F11" stroke="#2A2D33" stroke-width="2"/><rect x="12" y="27" width="76" height="46" rx="5" fill="#FFD23F"/><circle cx="12" cy="50" r="7.5" fill="#0E0F11"/><circle cx="88" cy="50" r="7.5" fill="#0E0F11"/><line x1="68" y1="31" x2="68" y2="69" stroke="#0E0F11" stroke-width="2.6" stroke-dasharray="3.4 3"/><text x="40.5" y="61.8" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-weight="900" font-size="33" fill="#0E0F11">AG</text></svg>Akhil Garikipati</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../work.html" aria-current="page">Work</a>
+      <a href="../about.html">About</a>
+      <a href="../resume.html">Résumé</a>
+      <a class="btn y" href="../contact.html">Get in touch</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="cs-hero">
+    <div class="wrap">
+      <div class="still"><img src="../assets/img/madison-verdict.jpg" width="1912" height="800" alt="Madison's result for a real reply: 13 out of 100, off-brand. Its reasoning: the reply sends the Owner to a self-service website instead of handling the request."></div>
+      <div class="meta">
+        <div>
+          <div class="ns">Now showing</div>
+          <h1>Madison</h1>
+          <p class="tagline">Does this reply sound like Flexjet? Madison answers in seconds. A person still decides.</p>
+          <div class="billing">A brand-voice checker · <b>Written, built and tested by Akhil Garikipati</b><br>INFO 7375 course project · Sep–Dec 2026 · Python · Gemini API · n8n · Render</div>
+        </div>
+        <div class="btns"><a class="btn y" href="https://madison-brand-voice.onrender.com">Try it live ↗</a></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap cs-body">
+    <nav class="side" aria-label="On this page">
+      <a href="#plot">The plot</a><a href="#built">What I built</a><a href="#how">How it works</a><a href="#box">Box office</a><a href="#bloopers">Bloopers</a>
+    </nav>
+    <div>
+      <section class="scene prose" id="plot">
+        <span class="ns grey">Scene 1</span>
+        <h2>The plot</h2>
+        <p>Flexjet sells fractional ownership of private jets, and its Owner Services team writes to people who paid for a luxury experience. A reply that reads like an airline help desk ("visit our website, sign in, click cancel") is off-brand, even when every fact in it is right.</p>
+        <p>Checking every reply by hand doesn't scale. A generic AI rewrite sounds like every other company. So the question I built Madison around is the one I keep asking about any AI product: <b>how would the team know it worked?</b></p>
+        <p class="muted">A student project. Not affiliated with or endorsed by Flexjet. Every sample message is synthetic.</p>
+      </section>
+
+      <section class="scene" id="built">
+        <span class="ns grey">Scene 2</span>
+        <h2>What I built</h2>
+        <div class="feat reveal">
+          <div class="num">01</div>
+          <div>
+            <h3>A score you can trace</h3>
+            <p>Gemini rates five qualities from 1 to 5: tone, Owner focus, concierge-style service, brand language and clarity. Code, not the AI, turns them into the score out of 100 with fixed weights (20, 25, 25, 15, 15). 75 and up is on-brand. Under 50 is off-brand.</p>
+          </div>
+        </div>
+        <figure class="reveal"><div class="still"><img src="../assets/img/madison-fixes.jpg" width="1912" height="800" alt="Three flagged phrases, each with an on-brand replacement and the reason."></div><figcaption>Real screen · the exact phrases to change, each with a replacement · Dec 15, 2026</figcaption></figure>
+        <div class="feat reveal" style="margin-top:26px">
+          <div class="num">02</div>
+          <div>
+            <h3>The exact phrases to fix</h3>
+            <p>No "improve your tone." Madison quotes the words that broke the voice, offers a replacement for each and highlights them in the reply. A quote that isn't really in the reply gets flagged, so the evidence can't be invented.</p>
+          </div>
+        </div>
+        <div class="feat reveal">
+          <div class="num">03</div>
+          <div>
+            <h3>A rewrite that has to earn its pass</h3>
+            <p>The rewrite goes through seven guardrails written in code: no new placeholders, no new numbers or fees, no claim that something is already done. Then the same checker scores it again without being told it's a rewrite. It needs 75/100 and 60% confidence. If it misses, Madison revises once with the checker's notes.</p>
+          </div>
+        </div>
+        <figure class="reveal"><div class="still"><img src="../assets/img/madison-rewrite.jpg" width="1912" height="800" alt="Passed after one revision: the first draft was blocked for claiming something was already updated; the revision scored 100 on the blind re-check."></div><figcaption>Real screen · first draft blocked by guardrail G7, revision passed 100/100 · Dec 15, 2026</figcaption></figure>
+      </section>
+
+      <section class="scene" id="how">
+        <span class="ns grey">Scene 3</span>
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><div><b>Collect once.</b> A data pipeline pulled 231 records from four sources: Flexjet's own newsroom (70), Robb Report aviation coverage (17), travel-support replies to test on (84) and sentences that people had rated for formality (60). Twelve quality checks ran before anything was saved.</div></li>
+          <li><div><b>Learn the voice from the source.</b> Gemini wrote a voice profile from Flexjet's press releases. I checked its 12 quotes word for word against the originals: 12 of 12 were real.</div></li>
+          <li><div><b>Score, rewrite, re-score blind.</b> A 100-node n8n workflow ran the full audit. On 84 replies the average went from 17 to 85, with 75 ready to send and 9 routed to a person, each with a reason.</div></li>
+          <li><div><b>Test the judge.</b> I compared Madison's formality calls with the human ratings. Agreement (Cohen's kappa) came out at 0.40. I set 0.60 as the bar for letting it approve anything alone, so the gate stays closed and every result says "pending your sign-off."</div></li>
+          <li><div><b>Ship it where people can use it.</b> I ported the live path to Python, checked the port against the workflow's own output for all 84 replies, and put it on a public page. Then I watched three people use it and changed five things in the interface.</div></li>
+        </ol>
+        <figure class="reveal"><div class="still"><img src="../assets/img/n8n-canvas.jpg" width="1912" height="800" alt="The full n8n workflow canvas behind Madison's batch audit."></div><figcaption>Behind the scenes · the n8n workflow behind the batch audit · Oct 2026</figcaption></figure>
+        <figure class="reveal"><div class="still"><img src="../assets/img/madison-guards.jpg" width="1912" height="800" alt="Seven guardrail checks of a rewrite, four must-pass and three style checks, all passed."></div><figcaption>Real screen · seven checks run by code, not AI · Dec 15, 2026</figcaption></figure>
+      </section>
+
+      <section class="scene" id="box">
+        <span class="ns grey">Scene 4</span>
+        <h2>Box office</h2>
+        <div class="stats" style="grid-template-columns:1fr 1fr">
+          <div class="stat reveal"><div class="n">17 → 85</div><div class="l">Average brand score on 84 replies, before and after the workflow.</div><span class="lbl">Source · A4 final run · Oct 8, 2026</span></div>
+          <div class="stat reveal"><div class="n">0.40</div><div class="l">Agreement with human raters. Under my 0.60 bar, so a person signs off.</div><span class="lbl">Source · Cohen's kappa · 60 sentences</span></div>
+          <div class="stat reveal"><div class="n">12 / 12</div><div class="l">Quotes in the voice profile found word for word in Flexjet's own releases.</div><span class="lbl">Source · hallucination check · Oct 8, 2026</span></div>
+          <div class="stat reveal"><div class="n">84 / 84</div><div class="l">Replies where the live Python port matched the original workflow's decisions.</div><span class="lbl">Source · port tests · Oct 18, 2026</span></div>
+        </div>
+      </section>
+
+      <section class="scene" id="bloopers">
+        <span class="ns grey">Scene 5</span>
+        <h2>Bloopers</h2>
+        <p class="lede" style="margin-bottom:22px">Every case study ends with what broke. These are the ones that taught me the most.</p>
+        <div class="bloopers">
+          <div class="blooper reveal">
+            <span class="lbl">Take 1 · Nov 5, 2026</span>
+            <p>I ran my own value proposition through Madison. It rewrote "I help AI product teams win over non-technical customers" into <q>an elevated aviation experience for Flexjet Owners</q>, then scored it 100 out of 100, ready to use.</p>
+            <p><b>What I took from it:</b> a score can tell you text matches a voice. Only a person can tell you it's the right voice.</p>
+          </div>
+          <div class="blooper reveal">
+            <span class="lbl">Take 2 · Dec 15, 2026</span>
+            <p>A rewrite passed every guardrail and the blind re-check at 100/100. It also promised to <q>credit your flight account balance</q>. The original never offered that.</p>
+            <p><b>What I took from it:</b> my guardrails catch invented numbers and invented progress. They don't catch invented promises. That's exactly why the sign-off banner isn't decoration.</p>
+          </div>
+          <div class="blooper reveal">
+            <span class="lbl">Take 3 · Oct 18, 2026</span>
+            <p>On a reply where all five scores were 5 out of 5, the page still tagged one of them "lowest." Fixed and redeployed the same night.</p>
+          </div>
+        </div>
+        <figure class="reveal"><div class="still"><img src="../assets/img/madison-gate.jpg" width="1912" height="800" alt="Madison's pending sign-off banner explaining the 0.40 agreement and the 0.60 bar."></div><figcaption>Real screen · the banner on every result · Dec 15, 2026</figcaption></figure>
+      </section>
+
+      <a class="next-cs" href="brandread.html"><div><span class="lbl">Next feature</span><div class="p-tt">BrandRead</div></div><span class="lbl">Case study →</span></a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <a class="compact" href="../index.html" style="font-size:18px"><svg class="tk" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="1" y="1" width="98" height="98" rx="20" fill="#0E0F11" stroke="#2A2D33" stroke-width="2"/><rect x="12" y="27" width="76" height="46" rx="5" fill="#FFD23F"/><circle cx="12" cy="50" r="7.5" fill="#0E0F11"/><circle cx="88" cy="50" r="7.5" fill="#0E0F11"/><line x1="68" y1="31" x2="68" y2="69" stroke="#0E0F11" stroke-width="2.6" stroke-dasharray="3.4 3"/><text x="40.5" y="61.8" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-weight="900" font-size="33" fill="#0E0F11">AG</text></svg>Akhil Garikipati</a>
+    <nav aria-label="Elsewhere">
+      <a href="mailto:garikipati.ak@northeastern.edu">Email</a>
+      <a href="https://www.linkedin.com/in/akhil-garikipati">LinkedIn</a>
+      <a href="https://github.com/AkhilGarikipati">GitHub</a>
+      <a href="https://agarikipati.substack.com">Substack</a>
+      <a href="https://madison-brand-voice.onrender.com">Madison (live)</a>
+    </nav>
+    <span class="lbl">Filmed in Visakhapatnam &amp; Boston · Updated Dec 2026</span>
+  </div>
+</footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
